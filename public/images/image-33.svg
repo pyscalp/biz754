@@ -1,0 +1,6 @@
+<!-- public/images/placeholder-4.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" fill="none" stroke="#D1D5DB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="0" y="0" width="400" height="300" fill="#E5E7EB"/>
+  <path d="M100 150 A50 50 0 1 1 200 150 A50 50 0 1 0 300 150" stroke="#6B7280" fill="none"/>
+  <text x="50%" y="50%" font-family="Inter, sans-serif" font-size="24" fill="#6B7280" text-anchor="middle" alignment-baseline="middle">Project 4</text>
+</svg>

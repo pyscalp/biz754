@@ -1,0 +1,13 @@
+<!-- public/images/hero-bg.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+  <rect width="1920" height="1080" fill="url(#gradient)"/>
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="300" r="150" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="1700" cy="800" r="200" fill="rgba(255,255,255,0.05)"/>
+  <path d="M0 600 C400 400, 800 800, 1200 600 S1920 400, 1920 400 V1080 H0 Z" fill="rgba(255,255,255,0.03)"/>
+</svg>
